@@ -43,6 +43,7 @@ Third-party skills stored here so any project can pull them in. **They are not c
 | `copywriting` | When the user wants to write or rewrite page copy (homepage, landing, pricing, feature), or asks which headline, promise, or message to lead | — |
 | `core-web-vitals` | Optimize Core Web Vitals (LCP, INP, CLS) for better page experience using field and lab evidence. Use when asked to "improve Core Web Vitals | — |
 | `cosmos-vulnerability-scanner` | Scans Cosmos SDK blockchain modules and CosmWasm contracts for consensus-critical vulnerabilities — chain halts, fund loss, state divergence | — |
+| `court` | Put an idea on trial in front of a jury of 12 Claudes: prosecutor, defense, rebuttals, 12 independent juror votes and a judge's verdict | LICENSE |
 | `coverage-analysis` | Measures and interprets what a fuzzing campaign actually reaches, using llvm-cov, lcov, or a fuzzer's own coverage output. Covers baselining | — |
 | `c-review` | Performs comprehensive C/C++ security review for memory corruption, integer overflows, race conditions, and platform-specific vulnerabilitie | — |
 | `cro` | When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or re | — |
