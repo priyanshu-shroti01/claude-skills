@@ -30,6 +30,7 @@ require?"** Load the minimum. Name what might come later. Exclude the rest.
 | Market/competitor context needed | research-intelligence, competitor-analysis |
 | Website shipping publicly | technical-seo, geo, accessibility (agent), production-readiness |
 | Animation/motion emphasis | motion-director |
+| ShrotiHost employee or Founder digital human | shrotihost-digital-humans for identity, mesh, rig and acceptance; r3f-scenes for the viewer |
 | 3D / product visualization | r3f-scenes; exploded-views if explosion; 3d-director |
 | Scroll-cinematic "fly-through" landing (pre-rendered video) | lets-scroll (external, optional — paid generation, budget approved first); r3f-scenes instead when real-time interaction is needed |
 | 3D hero / shader raw material needed | threeui (external, optional — Community subset only) *through* r3f-scenes' rules |

@@ -62,7 +62,8 @@ skills:
   image-generation:      { risk: medium, runtime: false, triggers: [] }
   video-generation:      { risk: medium, runtime: false, triggers: [] }
   # 3d
-  r3f-scenes:            { risk: low, triggers: [3d scene, three.js, react three fiber, avatar model] }
+  r3f-scenes:            { risk: low, triggers: [3d scene, three.js, react three fiber] }
+  shrotihost-digital-humans: { risk: low, runtime: false, triggers: [] }
   exploded-views:        { risk: low, runtime: false, triggers: [] }
   # growth
   growth-analysis:       { risk: low, triggers: [growth, conversion, funnel, traffic, signups] }
