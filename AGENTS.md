@@ -85,3 +85,5 @@ In Claude Code, agents are available as subagents (from `.claude/agents/`).
 The Commander delegates by launching the specialist with a task brief that
 includes: goal, constraints, relevant files, expected output, and which gates
 apply. Workflows (`workflows/`) define standard delegation sequences.
+
+For ShrotiHost workforce character construction or avatar acceptance, use [shrotihost-digital-humans](skills/3d/shrotihost-digital-humans/SKILL.md).

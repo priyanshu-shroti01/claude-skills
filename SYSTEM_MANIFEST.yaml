@@ -89,6 +89,7 @@ media:
 three_d:
   react_three_fiber: { status: optional, source: external, ref: react-three-fiber }
   drei: { status: optional, source: external, ref: drei }
+  shrotihost_digital_humans: { status: required, source: internal, path: skills/3d/shrotihost-digital-humans }
   exploded_views: { status: optional, source: internal, path: skills/3d/exploded-views }
   gsap: { status: optional, source: external, ref: gsap }
   lets_scroll: { status: optional, source: external, ref: lets-scroll, note: scroll-scrubbed cinematic landings }
@@ -166,7 +167,7 @@ skills:
   qa: [functional-qa, visual-qa]
   seo: [technical-seo, geo]
   media: [image-generation, video-generation]
-  "3d": [r3f-scenes, exploded-views]
+  "3d": [r3f-scenes, exploded-views, shrotihost-digital-humans]
   growth: [growth-analysis, lead-research, launch-playbook]
   production: [production-readiness, deployment-gates]
   support: [support-playbook, cpanel-whm-guide, ticket-triage]

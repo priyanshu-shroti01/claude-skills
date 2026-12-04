@@ -139,3 +139,5 @@ approval — never modify them silently.
 | Machine setup | `scripts/bootstrap.sh`, `docs/installation/bootstrap.md` |
 | Health check | `scripts/doctor.sh` |
 | New project | `scripts/project-init.sh` |
+
+For ShrotiHost workforce character construction or avatar acceptance, use [shrotihost-digital-humans](skills/3d/shrotihost-digital-humans/SKILL.md).
